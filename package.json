@@ -25,6 +25,7 @@
   "homepage": "https://github.com/Ilikegoldanduck/messenger-slack-bot#readme",
   "dependencies": {
     "@slack/bolt": "^5.2.1",
+    "@vercel/slack-bolt": "^2.0.1",
     "dotenv": "^18.0.10"
   },
   "devDependencies": {

@@ -9,11 +9,17 @@ const app = new App({
 });
 
 (async () => {
-    app.command('/mail', async ({command, ack, respond}) => {
+    app.event('app_mention', async({event, say}) => {
+        await say(`Hi!`);
+    });
+
+    app.command('/mail', async ({command, ack, respond, say}) => {        
+        await say(`real`)
+
         await ack();
 
-        await respond('${command.text');
-    })
+        await respond(`${command.text}`);
+    });
 
     await app.start(process.env.PORT || 3000);
 
